@@ -1,0 +1,52 @@
+{
+  "cargos": [
+    {"chave": "dono", "nome": "🥀 Anfitrião(ã)", "perms": "dono", "cor": "#B3122E", "exibir": true},
+    {"chave": "guardiao", "nome": "Guardião do Salão", "perms": "guardiao", "cor": "#D4455E", "exibir": true},
+    {"chave": "moderador", "nome": "Mordomo", "perms": "moderador", "cor": "#C98A94", "exibir": true},
+    {"chave": "membro", "nome": "Convidado", "perms": "membro", "cor": "#E3B9C0"},
+    {"chave": "silenciado", "nome": "Silenciado", "perms": "silenciado", "cor": "#6B6B6B"}
+  ],
+  "categorias": [
+    {
+      "chave": "recepcao", "nome": "🌹 RECEPÇÃO", "visibilidade": "leitura",
+      "canais": [
+        {"chave": "boas_vindas", "nome": "🕯️・boas-vindas", "topico": "A porta do salão.", "aliases": ["boas-vindas", "bem-vindo", "bem-vindos"]},
+        {"chave": "regras", "nome": "📜・juramentos", "topico": "As regras da casa.", "aliases": ["regras", "juramentos"],
+         "mensagem": {"titulo": "Juramentos do salão", "cor": "#B3122E", "texto": "1. Cortesia acima de tudo: nada de ofensa, assédio, ódio ou conteúdo sexual.\n2. Sem spam, golpe, link suspeito ou divulgação sem combinar.\n3. Sem expor dados pessoais, seus ou de outras pessoas.\n4. Cada pessoa é convidada: ninguém cobra atenção, presença ou resposta de ninguém.\n5. A palavra da equipe encerra a discussão. Discorda? Abra um tíquete, com calma.\n\nQuebrar um juramento leva a aviso, silêncio ou banimento, conforme a gravidade."}},
+        {"chave": "anuncios", "nome": "📣・proclamações", "tipo": "anuncio", "topico": "Avisos oficiais do PCTC.", "aliases": ["anuncios", "avisos", "proclamacoes"]},
+        {"chave": "servidores", "funcao": "servidores", "nome": "♊☏-servidores-☏♊", "topico": "Todas as comunidades da rede Anúbis.", "aliases": ["servidores"],
+         "mensagem": {"titulo": "♊ A rede Anúbis ♊", "cor": "#B3122E", "texto": "{rede}"}}
+      ]
+    },
+    {
+      "chave": "salao", "nome": "🥂 SALÃO", "adotar": ["Canais de Texto", "Text Channels"],
+      "canais": [
+        {"chave": "conversa", "nome": "🥂・salão", "topico": "Conversa livre, com etiqueta e sem frescura.", "aliases": ["geral", "chat", "general", "salao"]},
+        {"chave": "sugestoes", "nome": "💌・cartas", "topico": "Use /sugerir. O salão vota.", "aliases": ["sugestoes", "cartas"]},
+        {"chave": "galeria", "nome": "🖼️・galeria", "topico": "Imagens, arte e capturas.", "aliases": ["galeria", "midia", "fotos"]},
+        {"chave": "dedicatorias", "nome": "🌹・dedicatórias", "topico": "Use /dedicatoria para escrever algo bonito a alguém.", "aliases": ["dedicatorias"]}
+      ]
+    },
+    {
+      "chave": "voz", "nome": "🎼 PALCO", "adotar": ["Canais de Voz", "Voice Channels"],
+      "canais": [
+        {"chave": "voz_palco", "nome": "🎼 Palco", "tipo": "voz", "aliases": ["Geral", "General"]},
+        {"chave": "voz_reservado", "nome": "🕯️ Reservado", "tipo": "voz"}
+      ]
+    },
+    {
+      "chave": "tiquetes", "nome": "🎫 PEDIDOS DE AJUDA", "visibilidade": "equipe",
+      "canais": [
+        {"chave": "atendimento", "nome": "🎫・atendimento", "visibilidade": "leitura", "topico": "Abra um tíquete para falar em particular com a equipe.", "aliases": ["atendimento", "suporte"]}
+      ]
+    },
+    {
+      "chave": "equipe", "nome": "🛡️ BASTIDORES", "visibilidade": "equipe",
+      "canais": [
+        {"chave": "comando", "nome": "🛡️・comando", "topico": "Conversa da equipe."},
+        {"chave": "logs", "funcao": "logs", "nome": "📋・registros", "topico": "Registros do bot: moderação, erros e entradas.", "aliases": ["logs", "registros"]},
+        {"chave": "denuncias", "funcao": "denuncias", "nome": "🚨・denúncias", "topico": "Denúncias privadas dos membros.", "aliases": ["denuncias"]}
+      ]
+    }
+  ]
+}

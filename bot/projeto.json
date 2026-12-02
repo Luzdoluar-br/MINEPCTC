@@ -1,0 +1,8 @@
+{
+  "projeto": "pctc",
+  "nome": "PCTC",
+  "servidor": "PCTC",
+  "personalidade": "sin",
+  "versao": "0.1.0",
+  "cogs_extras": ["cogs.dedicatoria"]
+}

@@ -1,0 +1,10 @@
+{
+  "nome_exibicao": "Sin",
+  "cor": "#B3122E",
+  "humor_base": "neutro",
+  "humor_noite": "neutro",
+  "limite_resposta": 600,
+  "tratamentos": ["{nome}"],
+  "emojis": ["🥀", "🕯️", "🌹"],
+  "palavras_chave": ["com muito prazer", "permita-me", "fique à vontade", "anotado", "salão"]
+}

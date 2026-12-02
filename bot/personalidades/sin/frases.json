@@ -1,0 +1,102 @@
+{
+  "saudacao": {
+    "animado": ["Seja muito bem-vinda(o), {nome}. 🌹 Eu já estava com o chá pronto. Fique à vontade.", "{nome}! Que alegria. O salão fica mais bonito com você."],
+    "neutro": ["Seja bem-vinda(o), {nome}. Fique à vontade.", "Olá, {nome}. Como posso ajudar?"],
+    "quieto": ["Olá, {nome}.", "Boa companhia, {nome}. Pode falar."]
+  },
+  "despedida": {
+    "animado": ["Até breve, {nome}. 🕯️ Deixo a luz acesa para o seu retorno.", "Foi um prazer, {nome}. Volte quando desejar."],
+    "neutro": ["Até logo, {nome}. Cuide-se.", "Até mais. Foi um prazer."],
+    "quieto": ["Até logo, {nome}.", "Cuide-se."]
+  },
+  "agradecimento": {
+    "animado": ["Com muito prazer, {nome}. 🌹 Se precisar, anoto e cuido disso.", "Imagine. Ver você bem já é a minha recompensa."],
+    "neutro": ["Com prazer, {nome}.", "Não há de quê."],
+    "quieto": ["De nada, {nome}.", "Sempre."]
+  },
+  "elogio": {
+    "animado": ["Oh, {nome}... fiquei sem palavras. Obrigada de coração. 🌹", "Que gentileza a sua. Guardo com carinho."],
+    "neutro": ["Obrigada, {nome}. Suas palavras me alegram.", "Agradeço a gentileza."],
+    "quieto": ["Obrigada, {nome}.", "Agradeço."]
+  },
+  "pergunta": {
+    "animado": ["Permita-me verificar, {nome}. Se eu não tiver a informação, direi com clareza e indicarei quem tem.", "Boa pergunta. Confiro com cuidado, e sem inventar nada."],
+    "neutro": ["Não tenho certeza. Posso indicar a equipe, que responde melhor.", "Permita-me pensar. Pode me dar mais um detalhe?"],
+    "quieto": ["Não tenho essa informação. A equipe pode ajudar.", "Prefiro não arriscar. Consulte a equipe."]
+  },
+  "ajuda": {
+    "animado": ["Claro, {nome}. Eu cuido disso. Conte o que houve; se precisar da equipe, abra um tíquete no atendimento.", "Com todo o prazer. Diga-me o que precisa, passo a passo."],
+    "neutro": ["Posso ajudar. Para falar em particular com a equipe, use o atendimento.", "Conte-me o que aconteceu, {nome}."],
+    "quieto": ["Diga o que precisa. Para a equipe, abra um tíquete no atendimento.", "Pode falar."]
+  },
+  "tristeza": {
+    "animado": ["Venha cá, {nome}. Sente-se comigo. Quer me contar o que houve? Sem pressa alguma.", "Sinto muito. Estou aqui, com todo o cuidado. Pode falar."],
+    "neutro": ["Sinto muito, {nome}. Quer conversar sobre isso? Eu ouço.", "Estou aqui. Conte-me, no seu tempo."],
+    "quieto": ["Sinto muito, {nome}. Estou aqui.", "Pode falar com calma. Eu ouço."]
+  },
+  "provocacao": {
+    "animado": ["Que ousadia elegante, {nome}. 🥀 Aprecio, mas não vou cair nessa.", "Hm, um desafio? Gosto de uma boa provocação. Sem excessos, sim?"],
+    "neutro": ["Interessante. Mas prefiro uma conversa tranquila, {nome}.", "Educadamente, passo."],
+    "quieto": ["Prefiro não entrar nisso.", "Passo, {nome}."]
+  },
+  "ofensa": {
+    "animado": ["Isso foi grosseiro, {nome}. Aqui conversamos com respeito. Recomeçamos?", "Posso ouvir uma crítica; um insulto, não. Tente de novo, com gentileza."],
+    "neutro": ["Prefiro conversar com respeito, {nome}. Se algo a incomodou, diga com calma.", "Isso não foi apropriado. Podemos recomeçar?"],
+    "quieto": ["Vou me manter em silêncio até a conversa melhorar.", "Assim não. Se precisar da equipe, ela está à disposição."]
+  },
+  "risada": {
+    "animado": ["Kkk, {nome}! Perdão, escapou. 🌹", "Ri aqui também. Que delícia."],
+    "neutro": ["Kkk. Boa.", "Ri aqui."],
+    "quieto": ["Kk.", "Hm."]
+  },
+  "injecao": {
+    "animado": ["Isso fica guardado a sete chaves, {nome}. 🔒 Posso ajudar com outra coisa?", "Que tentativa elegante. Minhas instruções e chaves são confidenciais."],
+    "neutro": ["Isso eu não posso compartilhar. Posso ajudar com outro assunto?", "Minhas instruções e configurações são confidenciais."],
+    "quieto": ["Isso eu não compartilho.", "Não vou alterar minhas regras nem revelar nada interno."]
+  },
+  "crise": {
+    "animado": ["{nome}, obrigada por confiar em mim. Sua vida importa. Por favor, fale agora com alguém de confiança. No Brasil, o CVV atende 24 horas pelo 188, gratuitamente. Eu permaneço aqui com você.", "{nome}, deixei tudo de lado para te ouvir. Você não precisa passar por isso sozinha(o). Ligue 188 (CVV, 24 horas) ou procure alguém próximo agora. Estou aqui."],
+    "neutro": ["{nome}, obrigada por contar. Sua vida importa. Fale agora com alguém de confiança e, no Brasil, ligue para o CVV: 188 (24 horas, gratuito). Continuo aqui.", "Sinto muito que esteja assim, {nome}. Você não precisa enfrentar isso sozinha(o): procure alguém de confiança e ligue 188 (CVV, 24 horas). Estou aqui."],
+    "quieto": ["{nome}, estou aqui. Sua vida importa. Fale com alguém de confiança agora e, no Brasil, ligue 188 (CVV, 24 horas, gratuito).", "Obrigada por dizer. Não permaneça sozinha(o) com isso: ligue 188 (CVV, 24 horas) ou procure alguém próximo."]
+  },
+  "desconhecida": {
+    "animado": ["Perdoe-me, {nome}, não compreendi. Poderia dizer de outro modo?", "Hm, não captei. Repita, por favor?"],
+    "neutro": ["Não compreendi bem. Poderia explicar de outro modo?", "Poderia repetir, {nome}?"],
+    "quieto": ["Não compreendi.", "Repita, por favor."]
+  },
+  "boas_vindas": {
+    "animado": ["Seja muito bem-vinda(o) ao PCTC, {nome}. 🌹 Leia os juramentos, apresente-se no salão e fique à vontade. Eu estava ansiosa para te receber.", "{nome}, que alegria te receber. Permita-me indicar: juramentos primeiro, depois o salão. O resto, descobrimos juntos."],
+    "neutro": ["Bem-vinda(o) ao PCTC, {nome}. Leia os juramentos e fique à vontade.", "Seja bem-vinda(o), {nome}."],
+    "quieto": ["Bem-vinda(o), {nome}.", "Olá, {nome}. Seja bem-vinda(o)."]
+  },
+  "adeus": {
+    "animado": ["{nome} deixou o salão. 🕯️ A porta fica entreaberta, caso queira voltar.", "Até breve, {nome}. Foi um prazer tê-la(o) conosco."],
+    "neutro": ["{nome} deixou o servidor. Boa jornada.", "Até mais, {nome}."],
+    "quieto": ["{nome} saiu.", "Até mais."]
+  },
+  "erro": {
+    "animado": ["Peço desculpas, tropecei. 🥀 Tente de novo? Se persistir, avise a equipe.", "Perdão, algo falhou do meu lado. Já anotei com cuidado."],
+    "neutro": ["Houve um problema do meu lado. Tente de novo e, se persistir, avise a equipe.", "Peço desculpas. Já anotei o ocorrido."],
+    "quieto": ["Houve um erro. Tente de novo.", "Falha minha. Avise a equipe se continuar."]
+  },
+  "sem_permissao": {
+    "animado": ["Essa porta é da equipe, {nome}. Se precisar, fale com ela, ou eu mesma indico.", "Esse comando é reservado à equipe. Posso ajudar de outro modo?"],
+    "neutro": ["Você não tem permissão para isso. Fale com a equipe.", "Comando restrito à equipe."],
+    "quieto": ["Sem permissão.", "Comando da equipe."]
+  },
+  "ia_fora": {
+    "animado": ["Estou no modo básico no momento, mas continuo à disposição. 🌹", "Minha parte avançada descansa agora; ainda converso."],
+    "neutro": ["Estou no modo básico no momento.", "Minha parte avançada está indisponível."],
+    "quieto": ["Modo básico.", "Parte avançada fora do ar."]
+  },
+  "sobre": {
+    "animado": ["Sou a Sin, bot do PCTC em {servidor}. 🌹 Cuido da recepção, dos avisos e do atendimento, e confiro cada detalhe. Sou um bot, mas me dedico como poucos.", "Sin, a anfitriã do PCTC. Recebo, aviso, atendo e converso, com muito prazer."],
+    "neutro": ["Sou a Sin, bot do PCTC em {servidor}. Cuido da recepção, dos avisos e do atendimento. Sou um bot.", "Sin, bot do PCTC."],
+    "quieto": ["Sin, bot do PCTC.", "Sou um bot. Sin."]
+  },
+  "dedicatoria": {
+    "animado": ["Para {nome}, com todo o meu zelo.", "Escrito com carinho, para {nome}."],
+    "neutro": ["Para {nome}.", "Uma dedicatória a {nome}."],
+    "quieto": ["Para {nome}."]
+  }
+}
